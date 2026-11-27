@@ -134,7 +134,7 @@ async function emailRequest(built: { subject: string; plain: string; name: strin
     method: "POST",
     headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
     body: JSON.stringify({
-      from: process.env.FORM_FROM_EMAIL ?? "Citrus Marriage Counseling website <noreply@dfd.llc>",
+      from: process.env.FORM_FROM_EMAIL ?? "Citrus Biblical Counseling website <noreply@dfd.llc>",
       to,
       ...(built.email ? { reply_to: built.email } : {}),
       subject: `${built.subject.replace(/^\S+\s/, "")} (${built.name})`,
