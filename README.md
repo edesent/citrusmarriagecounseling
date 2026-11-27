@@ -1,4 +1,4 @@
-# Citrus Marriage Counseling
+# Citrus Biblical Counseling
 
 Christian marriage counseling, premarital counseling and faith-based counseling with
 **Pastor Brandon Bankert**, a ministry of Bethel Baptist Church, Hernando, Florida.
