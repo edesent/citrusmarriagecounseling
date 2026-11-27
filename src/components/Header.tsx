@@ -15,7 +15,7 @@ function Wordmark({ dark = false }: { dark?: boolean }) {
         className="h-10 w-auto shrink-0 md:h-12"
       />
       <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
-        Citrus Marriage Counseling
+        Citrus Biblical Counseling
       </span>
     </span>
   );
