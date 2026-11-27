@@ -7,7 +7,7 @@
 export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.citrusmarriagecounseling.com").replace(/\/$/, "");
 
 export const practice = {
-  name: "Citrus Marriage Counseling",
+  name: "Citrus Biblical Counseling",
   /** Shown under the wordmark and in titles. */
   tagline: "Christian marriage counseling with Pastor Brandon Bankert",
   county: "Citrus County",
