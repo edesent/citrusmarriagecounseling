@@ -4,8 +4,8 @@
  * addresses stay in the hosting environment.
  */
 export const EDITOR = {
-  siteName: "Citrus Marriage Counseling",
-  siteShortName: "Citrus Marriage Counseling",
+  siteName: "Citrus Biblical Counseling",
+  siteShortName: "Citrus Biblical Counseling",
   publicSite: "citrusmarriagecounseling.com",
   // www is canonical; the apex redirects to it.
   hosts: ["www.citrusmarriagecounseling.com", "citrusmarriagecounseling.com", "localhost"],
