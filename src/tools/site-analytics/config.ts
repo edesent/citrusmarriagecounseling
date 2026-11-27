@@ -2,7 +2,7 @@
 
 export const analyticsConfig = {
   // Shown in the page heading.
-  siteName: "Citrus Marriage Counseling",
+  siteName: "Citrus Biblical Counseling",
 
   // The church's time zone: "today" and each day's midnight are counted here.
   timeZone: "America/New_York",
