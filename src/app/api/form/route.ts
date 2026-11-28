@@ -108,12 +108,12 @@ function consultationMessage(b: Body): Built {
     phone,
     contact: [phone, email].filter(Boolean).join(" · "),
     // Slack formatting.
-    text: ["*💍 Free consultation request — Citrus Marriage Counseling website*", ...rows.map(([k, v]) => `*${k}:* ${v}`), page && `_Sent from ${page}_`]
+    text: ["*💍 Free consultation request — Citrus Biblical Counseling website*", ...rows.map(([k, v]) => `*${k}:* ${v}`), page && `_Sent from ${page}_`]
       .filter(Boolean)
       .concat(note ? ["", note] : [])
       .join("\n"),
     // The same request as a plain email.
-    plain: ["Free consultation request from the Citrus Marriage Counseling website", "", ...rows.map(([k, v]) => `${k}: ${v}`)]
+    plain: ["Free consultation request from the Citrus Biblical Counseling website", "", ...rows.map(([k, v]) => `${k}: ${v}`)]
       .concat(note ? ["", note] : [])
       .concat(page ? ["", `Sent from ${page}`] : [])
       .join("\n"),
@@ -134,7 +134,7 @@ async function emailRequest(built: { subject: string; plain: string; name: strin
     method: "POST",
     headers: { authorization: `Bearer ${key}`, "content-type": "application/json" },
     body: JSON.stringify({
-      from: process.env.FORM_FROM_EMAIL ?? "Citrus Marriage Counseling website <noreply@dfd.llc>",
+      from: process.env.FORM_FROM_EMAIL ?? "Citrus Biblical Counseling website <noreply@dfd.llc>",
       to,
       ...(built.email ? { reply_to: built.email } : {}),
       subject: `${built.subject.replace(/^\S+\s/, "")} (${built.name})`,

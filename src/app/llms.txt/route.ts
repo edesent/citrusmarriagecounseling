@@ -21,7 +21,7 @@ export function GET() {
     ["Free consultation", "/free-consultation", "Request a free first consultation."],
     ["Areas served", "/areas", "Every community in Citrus County, with drive times to the church."],
   ];
-  const text = `# Citrus Marriage Counseling
+  const text = `# Citrus Biblical Counseling
 
 > Christian marriage counseling, premarital counseling, addiction counseling, counseling for depression and anxiety, and faith-based counseling in Citrus County, Florida, with ${pastor.styled} of ${church.name} in Hernando. The first consultation is free.
 

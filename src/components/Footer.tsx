@@ -21,7 +21,7 @@ export default function Footer() {
         <div>
           <div className="flex items-center gap-2.5">
             <Mark gap="var(--night-deep)" colors={["var(--gold)", "var(--gold-light)", "var(--gold-deep)"]} className="h-10 w-auto" />
-            <p className="display-soft text-xl">Citrus Marriage Counseling</p>
+            <p className="display-soft text-xl">Citrus Biblical Counseling</p>
           </div>
           <p className="mt-3 text-white/75">
             Christian marriage counseling with Pastor Brandon Bankert, a ministry of{" "}

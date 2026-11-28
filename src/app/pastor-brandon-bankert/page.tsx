@@ -139,7 +139,7 @@ export default function About() {
           <h2 className="display text-4xl md:text-5xl">A ministry of {church.name}</h2>
           <div className="text-lg text-ink/85">
             <p>
-              Citrus Marriage Counseling is a ministry of {church.name}, an independent Baptist church in Hernando since {church.founded}. Pastor
+              Citrus Biblical Counseling is a ministry of {church.name}, an independent Baptist church in Hernando since {church.founded}. Pastor
               Brandon counsels under the oversight of the church and is accountable to it. Pastor Brandon is a certified marriage counselor and
               provides Christian counseling grounded in Scripture.
             </p>

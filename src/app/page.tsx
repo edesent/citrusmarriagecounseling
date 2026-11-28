@@ -192,7 +192,7 @@ export default function Home() {
       <section className="border-b border-ink/8 bg-paper" aria-labelledby="glance">
         <div className="wrap py-12 md:py-14">
           <h2 id="glance" className="eyebrow text-accent-deep">
-            Citrus Marriage Counseling at a glance
+            Citrus Biblical Counseling at a glance
           </h2>
           <dl className="mt-6 grid gap-x-10 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
             {glance.map(([dt, dd]) => (

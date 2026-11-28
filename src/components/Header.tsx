@@ -15,7 +15,7 @@ function Wordmark({ dark = false }: { dark?: boolean }) {
         className="h-10 w-auto shrink-0 md:h-12"
       />
       <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
-        Citrus Marriage Counseling
+        Citrus Biblical Counseling
       </span>
     </span>
   );
@@ -58,7 +58,7 @@ export default function Header() {
       {/* Cream bar with dark type; the threefold cord runs underneath it as a slim rule. */}
       <header className="sticky top-0 z-40 bg-paper/97 shadow-[0_12px_30px_-26px_rgba(7,8,7,0.5)] backdrop-blur">
         <div className="wrap flex h-[4.5rem] items-center justify-between gap-2 sm:gap-4 md:h-20">
-          <Link href="/" aria-label="Citrus Marriage Counseling, home">
+          <Link href="/" aria-label="Citrus Biblical Counseling, home">
             <Wordmark />
           </Link>
           <nav className="hidden items-center gap-1 xl:flex" aria-label="Main">
