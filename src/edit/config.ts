@@ -4,11 +4,11 @@
  * addresses stay in the hosting environment.
  */
 export const EDITOR = {
-  siteName: "Citrus Biblical Counseling",
-  siteShortName: "Citrus Biblical Counseling",
-  publicSite: "citrusbiblicalcounseling.com",
+  siteName: "Renewed Biblical Counseling",
+  siteShortName: "Renewed Biblical Counseling",
+  publicSite: "renewedbiblicalcounseling.com",
   // The apex is canonical; www redirects to it.
-  hosts: ["citrusbiblicalcounseling.com", "www.citrusbiblicalcounseling.com", "localhost"],
+  hosts: ["renewedbiblicalcounseling.com", "www.renewedbiblicalcounseling.com", "localhost"],
   cookieName: "dfd_edesent_citrusmarriagecounseling_edit",
   // Gold dark enough for white button text in the sign-in email.
   accent: "#7f6210",

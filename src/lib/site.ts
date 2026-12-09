@@ -4,10 +4,10 @@
  * so a change here updates every page, the structured data and the sitemap.
  */
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://citrusbiblicalcounseling.com").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://renewedbiblicalcounseling.com").replace(/\/$/, "");
 
 export const practice = {
-  name: "Citrus Biblical Counseling",
+  name: "Renewed Biblical Counseling",
   /** Shown under the wordmark and in titles. */
   tagline: "Biblical counseling for couples, individuals, and families",
   county: "Citrus County",

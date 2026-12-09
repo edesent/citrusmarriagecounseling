@@ -40,7 +40,7 @@ const description =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "Christian Marriage Counseling in Citrus County, FL – Free Consultation",
+    default: "Renewed Biblical Counseling – Christian Counseling in Citrus County, FL",
     template: `%s | ${practice.name}`,
   },
   description,
@@ -51,7 +51,7 @@ export const metadata: Metadata = {
     siteName: practice.name,
     locale: "en_US",
     url: siteUrl,
-    title: "Christian Marriage Counseling in Citrus County, FL",
+    title: "Renewed Biblical Counseling – Christian Counseling in Citrus County, FL",
     description,
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Pastor Brandon Bankert, Christian marriage counseling in Citrus County, Florida" }],
   },
