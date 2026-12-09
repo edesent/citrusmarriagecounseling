@@ -9,7 +9,7 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.citrusm
 export const practice = {
   name: "Citrus Biblical Counseling",
   /** Shown under the wordmark and in titles. */
-  tagline: "Christian marriage counseling with Pastor Brandon Bankert",
+  tagline: "Biblical counseling for couples, individuals, and families",
   county: "Citrus County",
   state: "Florida",
   stateCode: "FL",

@@ -24,7 +24,7 @@ export default function Footer() {
             <p className="display-soft text-xl">Citrus Biblical Counseling</p>
           </div>
           <p className="mt-3 text-white/75">
-            Christian marriage counseling with Pastor Brandon Bankert, a ministry of{" "}
+            Biblical counseling for couples, individuals, and families with Pastor Brandon Bankert, a ministry of{" "}
             <a href={church.url} className="link text-white">
               {church.name}
             </a>
