@@ -3,7 +3,7 @@
 Christian marriage counseling, premarital counseling and faith-based counseling with
 **Pastor Brandon Bankert**, a ministry of Bethel Baptist Church, Hernando, Florida.
 
-Live: https://www.citrusmarriagecounseling.com · Church site: https://bethelbaptisthernando.org
+Live: https://citrusbiblicalcounseling.com · Church site: https://bethelbaptisthernando.org
 
 Next.js 16 (App Router), Tailwind 4, self-hosted fonts (Newsreader + Figtree), deployed on Vercel from `main`.
 
@@ -63,6 +63,6 @@ python3 scripts/mapgen.py <dir with citrus.geojson, water.geojson, routes.json> 
 
 ## Search setup still to do (by hand)
 
-- Google Search Console: verify `citrusmarriagecounseling.com` and submit `/sitemap.xml`.
+- Google Search Console: verify `citrusbiblicalcounseling.com` and submit `/sitemap.xml`.
 - Google Business Profile for "Citrus Biblical Counseling" at the church address, service area Citrus County.
 - Link to this site from Bethel's counseling section (`bethelbaptisthernando.org/ministries#counseling`).

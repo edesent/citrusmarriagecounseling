@@ -4,7 +4,7 @@
  * so a change here updates every page, the structured data and the sitemap.
  */
 
-export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://www.citrusmarriagecounseling.com").replace(/\/$/, "");
+export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://citrusbiblicalcounseling.com").replace(/\/$/, "");
 
 export const practice = {
   name: "Citrus Biblical Counseling",

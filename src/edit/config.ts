@@ -6,9 +6,9 @@
 export const EDITOR = {
   siteName: "Citrus Biblical Counseling",
   siteShortName: "Citrus Biblical Counseling",
-  publicSite: "citrusmarriagecounseling.com",
-  // www is canonical; the apex redirects to it.
-  hosts: ["www.citrusmarriagecounseling.com", "citrusmarriagecounseling.com", "localhost"],
+  publicSite: "citrusbiblicalcounseling.com",
+  // The apex is canonical; www redirects to it.
+  hosts: ["citrusbiblicalcounseling.com", "www.citrusbiblicalcounseling.com", "localhost"],
   cookieName: "dfd_edesent_citrusmarriagecounseling_edit",
   // Gold dark enough for white button text in the sign-in email.
   accent: "#7f6210",
