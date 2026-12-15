@@ -150,7 +150,7 @@ export default function MarriageCounseling() {
 
       <section className="bg-paper">
         <div className="wrap pb-16 md:pb-24">
-          <Faq title="Christian marriage counseling questions" items={[faq.therapy, faq.members, faq.cost, faq.sessions, faq.confidential, faq.abuse, faq.where]} />
+          <Faq title="Christian marriage counseling questions" items={[faq.therapy, faq.members, faq.cost, faq.sessions, faq.start, faq.confidential, faq.abuse, faq.where]} />
         </div>
       </section>
 
