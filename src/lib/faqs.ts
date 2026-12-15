@@ -23,7 +23,7 @@ export const faq = {
   },
   cost: {
     q: "What does it cost?",
-    a: `The first consultation is free. Premarital counseling is ${money(pricing.premaritalSession)} a session. ${marriageCost}`,
+    a: "The first consultation is free. Counseling is $50 per session, or unlimited sessions for $750 paid in full.",
   },
   where: {
     q: "Where do we meet?",
