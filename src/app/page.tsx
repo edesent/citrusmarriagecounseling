@@ -40,7 +40,7 @@ const steps = [
   {
     n: "2",
     h: "A set of sessions",
-    p: "Counseling is a set number of sessions, about an hour each, at Bethel Baptist Church in Hernando. You know the plan and the cost before you begin.",
+    p: "Meet with Pastor Brandon for practical, Scripture-centered sessions of about an hour. Choose $50 per session, or make one payment of $750 for unlimited counseling sessions.",
   },
   {
     n: "3",
