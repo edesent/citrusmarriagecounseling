@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { areas } from "@/lib/areas";
 import { church, otherHelp, phone, place } from "@/lib/site";
-import Braid, { Mark } from "./Braid";
+
 
 const services = [
   { href: "/christian-marriage-counseling", label: "Christian marriage counseling" },
