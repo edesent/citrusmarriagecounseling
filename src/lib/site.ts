@@ -9,7 +9,7 @@ export const siteUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://renewedbibl
 export const practice = {
   name: "Renewed Biblical Counseling",
   /** Shown under the wordmark and in titles. */
-  tagline: "Biblical counseling for couples, individuals, and families",
+  tagline: "BIBLICAL COUNSELING FOR RESTORED AND RENEWED LIVES",
   county: "Citrus County",
   state: "Florida",
   stateCode: "FL",
