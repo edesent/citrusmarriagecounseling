@@ -48,7 +48,7 @@ export default function Header() {
 
   return (
     <>
-      {/* Cream bar with dark type; the threefold cord runs underneath it as a slim rule. */}
+      {/* Cream bar with the Renewed Biblical Counseling logo. */}
       <header className="sticky top-0 z-40 bg-paper/97 shadow-[0_12px_30px_-26px_rgba(7,8,7,0.5)] backdrop-blur">
         <div className="wrap flex h-[4.5rem] items-center justify-between gap-2 sm:gap-4 md:h-20">
           <Link href="/" aria-label="Renewed Biblical Counseling, home">
