@@ -60,8 +60,8 @@ export default function Premarital() {
         <div className="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-[1fr_22rem]">
           <article className="copy max-w-3xl text-lg text-ink/85">
             <p>
-              The best time to work on a marriage is before it starts. Premarital counseling gives the two of you {pricing.premaritalSessions} unhurried
-              hours with a pastor to talk through the things couples usually fight about later, while it is still easy to talk about them.
+              The best time to work on a marriage is before it starts. Premarital counseling gives the two of you dedicated time with a pastor to
+              talk through the things couples usually fight about later, while it is still easy to talk about them.
             </p>
             <p>
               Pastor Brandon has been married since {pastor.marriedSince}. He will be honest with you, he will open the Bible with you, and he will
