@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav, phone } from "@/lib/site";
-import Braid, { Mark } from "./Braid";
+
 
 function Wordmark({ dark = false }: { dark?: boolean }) {
   return (
