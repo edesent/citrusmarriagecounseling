@@ -190,28 +190,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="bg-paper">
-        <div className="wrap py-12 md:py-16">
-          <div className="text-center">
-            <p className="eyebrow text-accent-deep">Areas of focus</p>
-            <h2 className="display mt-3 text-4xl md:text-5xl">Biblical help for life’s hardest moments.</h2>
-          </div>
-          <div className="mt-9 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {[
-              ["Marriage counseling", "/christian-marriage-counseling"],
-              ["Premarital counseling", "/premarital-counseling"],
-              ["Addiction counseling", "/christian-addiction-counseling"],
-              ["Depression & anxiety", "/christian-counseling-for-depression"],
-              ["Faith-based counseling", "/faith-based-counseling"],
-            ].map(([label, href]) => (
-              <Link key={href} href={href} className="flex min-h-24 items-center justify-center rounded-2xl border-2 border-accent/25 bg-cream px-5 py-6 text-center text-xl font-bold text-night shadow-sm transition hover:border-accent hover:bg-cream-deep sm:text-2xl">
-                {label}
-              </Link>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* At a glance: plain facts, written to be quoted by search engines and AI answers. */}
       <section className="border-b border-ink/8 bg-paper" aria-labelledby="glance">
         <div className="wrap py-12 md:py-14">
