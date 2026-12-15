@@ -25,7 +25,7 @@ export default function ConsultPopup() {
         ? "Depression or anxiety"
         : path.startsWith("/faith-based")
           ? "Faith-based counseling for me"
-          : "Marriage counseling";
+          : "Not sure yet";
 
   useEffect(() => {
     const onClick = (e: MouseEvent) => {
