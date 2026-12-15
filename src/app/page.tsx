@@ -103,16 +103,20 @@ export default function Home() {
                 Call <span className="num">{phone.display}</span>
               </a>
             </div>
-            <div className="mt-6 max-w-xl rounded-2xl border-2 border-accent bg-white p-4 shadow-md sm:p-5">
-              <p className="eyebrow text-accent-deep">Online counseling available by inquiry</p>
-              <div className="mt-1 flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
-                <div>
-                  <h2 className="display-soft text-2xl text-night">Prefer counseling from home?</h2>
-                  <p className="mt-1 text-sm text-ink/75">Ask about virtual counseling with Pastor Brandon.</p>
-                </div>
-                <a href="#virtual-counseling" className="btn btn-gold shrink-0 text-center">
-                  Explore virtual counseling
-                </a>
+            <div className="mt-7 max-w-2xl">
+              <p className="eyebrow text-accent-deep">Areas of focus</p>
+              <div className="mt-3 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {[
+                  ["Marriage counseling", "/christian-marriage-counseling"],
+                  ["Premarital counseling", "/premarital-counseling"],
+                  ["Addiction counseling", "/christian-addiction-counseling"],
+                  ["Depression & anxiety", "/christian-counseling-for-depression"],
+                  ["Faith-based counseling", "/faith-based-counseling"],
+                ].map(([label, href]) => (
+                  <Link key={href} href={href} className="flex min-h-16 items-center justify-center rounded-xl border-2 border-accent/25 bg-white px-4 py-4 text-center text-base font-bold text-night shadow-sm transition hover:border-accent hover:bg-cream sm:text-lg">
+                    {label}
+                  </Link>
+                ))}
               </div>
             </div>
             <p className="mt-6 text-ink/70">
