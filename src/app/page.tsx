@@ -114,7 +114,7 @@ export default function Home() {
                   ["Anxiety", "/christian-counseling-for-depression"],
                   ["Faith-based counseling", "/faith-based-counseling"],
                 ].map(([label, href]) => (
-                  <Link key={href} href={href} className="flex min-h-16 items-center justify-center rounded-xl border-2 border-accent/25 bg-white px-4 py-4 text-center text-base font-bold text-night shadow-sm transition hover:border-accent hover:bg-cream sm:text-lg">
+                  <Link key={label} href={href} className="flex min-h-16 items-center justify-center rounded-xl border-2 border-accent/25 bg-white px-4 py-4 text-center text-base font-bold text-night shadow-sm transition hover:border-accent hover:bg-cream sm:text-lg">
                     {label}
                   </Link>
                 ))}
