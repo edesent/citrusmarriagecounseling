@@ -31,7 +31,7 @@ export default function FaithBased() {
         title="Faith-based Christian counseling in Citrus County, FL"
         lede={
           <p>
-            Christian counseling for individuals and families with {pastor.styled} in Hernando: grief, family conflict, hard decisions and questions of
+            Christian counseling for individuals and families with {pastor.styled} in Hernando: family conflict, hard decisions and questions of
             faith. The first consultation is free.
           </p>
         }
