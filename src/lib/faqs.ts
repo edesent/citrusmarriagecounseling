@@ -45,7 +45,7 @@ export const faq = {
   },
   sessions: {
     q: "How long is a session, and how many will we need?",
-    a: "Sessions are about an hour. Premarital counseling is eight sessions. For marriage counseling, Pastor Brandon will suggest a number of sessions at the consultation, based on what you are facing.",
+    a: "Sessions are about an hour. You may pay per session or choose the unlimited-sessions package. During your free consultation, Pastor Brandon can explain how the options fit your counseling needs.",
   },
   addictionKinds: {
     q: "What kinds of addiction do you help with?",
