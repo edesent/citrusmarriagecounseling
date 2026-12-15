@@ -18,9 +18,9 @@ export default function Footer() {
     <footer className="bg-night-deep text-white">
       <div className="wrap grid gap-12 py-14 md:grid-cols-2 md:py-16 lg:grid-cols-[1.25fr_1fr_1fr_1fr]">
         <div>
-          <div className="flex items-center gap-2.5">
-            <Mark gap="var(--night-deep)" colors={["var(--gold)", "var(--gold-light)", "var(--gold-deep)"]} className="h-10 w-auto" />
-            <p className="display-soft text-xl">Renewed Biblical Counseling</p>
+          <div className="flex items-center gap-3">
+            <Image src="/img-7951.jpeg" alt="Renewed Biblical Counseling" width={160} height={160} className="h-12 w-12 rounded-full object-contain" />
+            <p className="display-soft text-xl">RENEWED Biblical Counseling</p>
           </div>
           <p className="mt-3 text-white/75">
             Biblical counseling for couples, individuals, and families with Pastor Brandon Bankert, a ministry of{" "}
