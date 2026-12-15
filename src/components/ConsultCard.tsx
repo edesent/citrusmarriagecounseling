@@ -24,7 +24,7 @@ export default function ConsultCard() {
         </div>
         <div className="flex justify-between gap-4">
           <dt className="text-muted">Unlimited-sessions package</dt>
-          <dd className="num text-right font-semibold">{money(pricing.unlimitedPackage)} paid in full</dd>
+          <dd className="num text-right font-semibold">{money(pricing.unlimitedPackage)} one-time payment</dd>
         </div>
         <div className="flex justify-between gap-4">
           <dt className="text-muted">Where</dt>
