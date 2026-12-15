@@ -64,9 +64,11 @@ export const pastor = {
  */
 export const pricing = {
   consultation: 0,
-  premaritalSession: 62.5,
+  session: 50,
+  unlimitedPackage: 750,
+  premaritalSession: 50,
   premaritalSessions: 8,
-  marriageSession: null as number | null,
+  marriageSession: 50 as number | null,
 };
 
 export const money = (n: number) => `$${n % 1 ? n.toFixed(2) : n}`;
