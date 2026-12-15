@@ -19,7 +19,7 @@ export default function Footer() {
       <div className="wrap grid gap-12 py-14 md:grid-cols-2 md:py-16 lg:grid-cols-[1.25fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-3">
-            <Image src="/img-9163.png" alt="Renewed Biblical Counseling" width={180} height={180} className="h-12 w-12 object-contain" />
+            <Image src="/img-9163.png" alt="Renewed Biblical Counseling" width={180} height={180} className="h-12 w-12 rounded-full object-cover" />
             <p className="display-soft text-xl">RENEWED Biblical Counseling</p>
           </div>
           <p className="mt-3 text-white/75">
