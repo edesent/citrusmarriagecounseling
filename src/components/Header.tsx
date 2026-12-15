@@ -6,14 +6,16 @@ import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
 import { nav, phone } from "@/lib/site";
 
-function Wordmark({ dark = false }: { dark?: boolean }) {
+function Wordmark() {
   return (
-    <span className="flex items-center gap-3">
-      <Image src="/img-7951.jpeg" alt="Renewed Biblical Counseling" width={160} height={160} priority className="h-11 w-11 shrink-0 rounded-full object-contain md:h-14 md:w-14" />
-      <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
-        RENEWED Biblical Counseling
-      </span>
-    </span>
+    <Image
+      src="/img-9163.png"
+      alt="Renewed Biblical Counseling"
+      width={180}
+      height={180}
+      priority
+      className="h-14 w-14 shrink-0 object-contain md:h-16 md:w-16"
+    />
   );
 }
 
