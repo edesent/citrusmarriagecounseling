@@ -81,6 +81,24 @@ export default function MarriageCounseling() {
               <li>Thinking about separating, and wanting to try once more first</li>
             </ul>
 
+
+            <h2>You are not the first to say it out loud</h2>
+            <p>
+              Most couples wait years before they ask for help. Here is what couples say when they finally do, and what Christian marriage
+              counseling with Pastor Brandon works on.
+            </p>
+            <div className="not-prose my-8 overflow-hidden rounded-[2rem] shadow-lg">
+              <img src={pics.marriageCouple.src} alt={pics.marriageCouple.alt} className="h-auto w-full" />
+            </div>
+            <ul className="not-prose grid gap-x-10 gap-y-8 md:grid-cols-2">
+              {struggles.map((s) => (
+                <li key={s.said} className="border-t-2 border-accent/40 pt-5">
+                  <p className="serif-italic text-2xl leading-snug text-night-deep">“{s.said}”</p>
+                  <p className="mt-2 text-base text-ink/75">{s.about}</p>
+                </li>
+              ))}
+            </ul>
+
             <h2>How marriage counseling sessions work</h2>
             <p>
               It starts with a <Link href="/free-consultation">free consultation</Link>. You tell Pastor Brandon what is going on, and he tells you
