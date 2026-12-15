@@ -86,16 +86,24 @@ export default function Home() {
       <section className="relative overflow-hidden bg-cream text-ink">
         <div className="wrap grid items-end gap-10 pt-10 md:pt-14 lg:grid-cols-[1.12fr_0.88fr] lg:gap-14">
           <div className="pb-10 lg:pb-20">
-            <p className="eyebrow text-accent-deep">Biblical counseling for couples, individuals &amp; families</p>
+            <p className="eyebrow text-accent-deep">Biblical counseling for individuals, couples &amp; families</p>
             <h1 className="display mt-4 text-[2.75rem] sm:text-6xl lg:text-[4.6rem]">
-              Biblical counseling for restored and renewed lives
+              Biblical counseling for every season of life
             </h1>
             {/* Bethel's gold script, one line: Ecclesiastes 4:12, the threefold cord. */}
             <p className="script mt-3 text-[2rem] text-accent sm:text-[2.6rem]">A threefold cord is not quickly broken.</p>
             <p className="mt-5 max-w-2xl text-lg text-ink/80 md:text-xl">
-              Sit down with {pastor.styled} at Bethel Baptist Church in Hernando. Honest, Bible-based counsel for marriage and premarital needs,
-              addiction, depression and anxiety, family concerns, and personal struggles. Your first consultation is free.
+              Sit down with {pastor.styled} at Bethel Baptist Church in Hernando for honest, Scripture-centered counsel. Renewed Biblical Counseling
+              serves individuals, couples and families facing marriage struggles, addiction, depression, anxiety and grief. Whether you are seeking
+              help for your relationship or walking through a personal hardship, you do not have to face it alone. Your first consultation is free.
             </p>
+            <div className="mt-6 flex flex-wrap gap-2" aria-label="Counseling specialties">
+              {["Marriage", "Addictions", "Depression", "Anxiety", "Grief"].map((area) => (
+                <span key={area} className="rounded-full border border-accent/40 bg-white/80 px-4 py-2 text-sm font-semibold text-night">
+                  {area}
+                </span>
+              ))}
+            </div>
             <div className="mt-8 flex flex-wrap items-center gap-3">
               <Link href="/free-consultation" className="btn btn-gold text-base">
                 Book a free consultation
