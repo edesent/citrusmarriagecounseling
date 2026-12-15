@@ -65,7 +65,7 @@ export default function Premarital() {
             </p>
             <p>
               Pastor Brandon has been married since {pastor.marriedSince}. He will be honest with you, he will open the Bible with you, and he will
-              shape the sessions around the two of you rather than a script.
+              listen to what matters to you, help you work through important questions, and bring biblical wisdom to your conversations as you prepare for marriage.
             </p>
 
             <h2>What premarital counseling covers</h2>
