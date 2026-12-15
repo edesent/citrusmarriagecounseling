@@ -28,7 +28,7 @@ export default function FreeConsultation() {
       <PageHero
         trail={[{ name: "Free consultation", path }]}
         eyebrow="Free consultation"
-        title="Book a free marriage counseling consultation"
+        title="Book a free biblical counseling consultation"
         lede={<p>One conversation with Pastor Brandon Bankert, at no cost, before you decide anything.</p>}
       />
       <section className="bg-paper">
