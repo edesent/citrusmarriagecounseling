@@ -10,8 +10,13 @@ function Wordmark({ dark = false }: { dark?: boolean }) {
   return (
     <span className="flex items-center gap-3">
       <Image src="/img-7951.jpeg" alt="Renewed Biblical Counseling" width={160} height={160} priority className="h-11 w-11 shrink-0 rounded-full object-contain md:h-14 md:w-14" />
-      <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
-        RENEWED Biblical Counseling
+      <span className="flex min-w-0 flex-col items-center justify-center text-center">
+        <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
+          RENEWED Biblical Counseling
+        </span>
+        <span className={`mt-1 max-w-[17rem] font-serif text-[0.48rem] font-semibold uppercase leading-tight tracking-[0.13em] sm:text-[0.58rem] md:text-[0.66rem] ${dark ? "text-white/85" : "text-night/75"}`}>
+          BIBLICAL COUNSELING FOR RESTORED AND RENEWED LIVES
+        </span>
       </span>
     </span>
   );
