@@ -338,13 +338,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* FAQ */}
-      <section className="bg-paper">
-        <div className="wrap py-16 md:py-24">
-          <Faq title="Questions about Christian marriage counseling" items={[faq.therapy, faq.members, faq.cost, faq.where, faq.confidential, faq.start]} />
-        </div>
-      </section>
-
       <CtaBand />
     </>
   );
