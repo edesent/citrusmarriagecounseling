@@ -16,7 +16,7 @@ const path = "/premarital-counseling";
 const description = `Christian premarital counseling in Citrus County, FL with Pastor Brandon Bankert in Hernando, ${money(pricing.premaritalSession)} a session. Free first consultation.`;
 
 export const metadata: Metadata = {
-  title: { absolute: "Christian Premarital Counseling in Citrus County, FL – $62.50/Session" },
+  title: { absolute: "Christian Premarital Counseling in Citrus County, FL – $50/Session" },
   description,
   alternates: { canonical: path },
   openGraph: { title: "Christian Premarital Counseling in Citrus County, FL", description, url: path, images: [{ url: pics.engagedCouple.src, width: pics.engagedCouple.w, height: pics.engagedCouple.h, alt: pics.engagedCouple.alt }] },
