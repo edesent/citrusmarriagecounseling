@@ -107,11 +107,9 @@ export default async function AreaPage({ params }: { params: Promise<{ slug: str
 
             <h2>Premarital counseling for {a.name} couples</h2>
             <p>
-              Getting married? All counseling is <span className="num">{money(pricing.session)}</span> per session, or <span className="num">{money(pricing.unlimitedPackage)}</span> paid in full for unlimited sessions. Premarital counseling with Pastor Brandon is
-              session. Florida couples who finish a registered premarital course
-              before applying for their license pay a smaller fee and skip the three-day wait
+              Getting married? Premarital counseling is available at the same simple rate as every other service: <span className="num">{money(pricing.session)}</span> per session, or choose the <span className="num">{money(pricing.unlimitedPackage)}</span> unlimited-sessions package with one payment in full. Florida couples who finish a registered premarital course before applying for their license pay a smaller fee and skip the three-day wait
               {a.slug === "inverness" ? "; the Clerk of Court’s office is right here in Inverness" : "; Citrus County licenses are issued by the Clerk of Court in Inverness"}
-              . <Link href="/premarital-counseling">Premarital counseling</Link>.
+              . <Link href="/premarital-counseling">Learn about premarital counseling</Link>.
             </p>
 
             <h2>{here ? "Finding the church" : `Getting to Bethel from ${a.name}`}</h2>
