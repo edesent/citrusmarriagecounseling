@@ -90,8 +90,8 @@ export default function Home() {
             <h1 className="display mt-4 text-[2.75rem] sm:text-6xl lg:text-[4.6rem]">
               Biblical counseling for every season of life
             </h1>
-            {/* Bethel's gold script, one line: Ecclesiastes 4:12, the threefold cord. */}
-            <p className="script mt-3 text-[2rem] text-accent sm:text-[2.6rem]">A threefold cord is not quickly broken.</p>
+            <p className="script mt-3 text-[2rem] text-accent sm:text-[2.6rem]">Be ye transformed by the renewing of your mind.</p>
+            <p className="mt-1 text-sm font-semibold uppercase tracking-wider text-accent-deep">Romans 12:2</p>
             <p className="mt-5 max-w-2xl text-lg text-ink/80 md:text-xl">
               Sit down with {pastor.styled} at Bethel Baptist Church in Hernando for honest, Scripture-centered counsel. Renewed Biblical Counseling
               serves individuals, couples and families facing marriage struggles, addiction, depression, anxiety and grief. Whether you are seeking
