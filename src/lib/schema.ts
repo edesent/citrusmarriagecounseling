@@ -70,14 +70,15 @@ export function siteGraph() {
           },
           {
             "@type": "Offer",
-            name: "Premarital counseling",
-            url: `${siteUrl}/premarital-counseling`,
-            priceSpecification: {
-              "@type": "UnitPriceSpecification",
-              price: pricing.premaritalSession,
-              priceCurrency: "USD",
-              referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitText: "session" },
-            },
+            name: "Counseling session",
+            price: pricing.session,
+            priceCurrency: "USD",
+          },
+          {
+            "@type": "Offer",
+            name: "Unlimited counseling sessions, paid in full",
+            price: pricing.unlimitedPackage,
+            priceCurrency: "USD",
           },
         ],
       },
