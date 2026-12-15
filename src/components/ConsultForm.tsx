@@ -13,6 +13,8 @@ export const topics = [
   "Addiction recovery",
   "Depression or anxiety",
   "Faith-based counseling for me",
+  "Grief or loss",
+  "Other biblical counseling",
   "Not sure yet",
 ] as const;
 
