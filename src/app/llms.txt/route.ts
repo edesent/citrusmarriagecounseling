@@ -31,7 +31,7 @@ export function GET() {
 - Approach: Christian, Bible-based (King James Bible) counseling from a pastor, under the oversight of ${church.name}. It is not licensed therapy; he refers people to doctors and licensed professionals when that is what they need.
 - Location: ${place.name}, ${place.street}, ${place.city}, ${place.stateCode} ${place.zip}, just off CR 486.
 - Phone: ${phone.display}
-- Cost: free first consultation. Premarital counseling ${money(pricing.premaritalSession)} a session. Marriage counseling cost is explained at the consultation.
+- Cost: free first consultation. All counseling services, including premarital counseling, are ${money(pricing.session)} per session or ${money(pricing.unlimitedPackage)} paid in full for unlimited sessions.
 - Sessions: about an hour each, at the church.
 - You do not need to be a member of ${church.name}, or of any church.
 - Service area: all of Citrus County, Florida: ${areas.flatMap((a) => [a.name, ...a.alsoServes]).join(", ")}.
