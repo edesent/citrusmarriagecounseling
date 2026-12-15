@@ -156,7 +156,6 @@ export default function Home() {
             </figcaption>
           </figure>
         </div>
-        <Braid id="braid-home-hero" gap="var(--cream)" className="block" />
       </section>
 
       {/* Virtual counseling option on the homepage. */}
