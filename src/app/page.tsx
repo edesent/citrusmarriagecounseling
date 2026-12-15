@@ -13,22 +13,6 @@ export const metadata: Metadata = {
   alternates: { canonical: siteUrl },
 };
 
-/** What people actually say when they call, and what Pastor Brandon helps with. */
-const struggles = [
-  { said: "We can’t talk without it turning into a fight.", about: "Communication and conflict: learning to listen, to answer softly, and to settle things before the sun goes down." },
-  { said: "I don’t know if I can trust you again.", about: "After an affair, lies or a secret: repentance, forgiveness, and the slow work of rebuilding trust." },
-  { said: "Money is tearing us apart.", about: "Debt, spending, one earner or two: getting on the same page and making a plan you both keep." },
-  { said: "We’re living like roommates.", about: "Distance and dryness: finding your way back to friendship, tenderness and intimacy." },
-  { said: "His family, her family, our kids.", about: "In-laws, stepchildren, adult children and grandchildren: whose voice comes first, and how to say so kindly." },
-  { said: "Retirement changed everything.", about: "A new season: sharing a house all day, a health crisis, caring for a parent, or a second marriage later in life." },
-  {
-    said: "One of us is drinking again.",
-    about: "Addiction in the home: alcohol, pills, pornography or gambling, and the trust it breaks. Help for the one who is struggling and the one beside them.",
-  },
-  { said: "I can’t get out of bed.", about: "Depression and anxiety that have settled over a marriage or a home, met with hope from Scripture, alongside your doctor." },
-  { said: "One of us is far from God.", about: "Faith differences: loving a spouse who doesn’t share your faith, or who has drifted from it." },
-  { said: "We’re getting married.", about: "Premarital counseling: eight sessions to lay a foundation before the wedding." },
-];
 
 const steps = [
   {
