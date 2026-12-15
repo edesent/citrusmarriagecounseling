@@ -62,7 +62,7 @@ const glance: [string, React.ReactNode][] = [
   ["Who it serves", "Couples, engaged couples, individuals and families across Citrus County: Inverness, Hernando, Crystal River, Beverly Hills, Lecanto, Homosassa, Floral City and more."],
   [
     "Cost",
-    `The first consultation is free. Premarital counseling is ${money(pricing.premaritalSession)} a session. Marriage counseling costs are explained at the consultation.`,
+    `The first consultation is free. All counseling services, including premarital counseling, are ${money(pricing.session)} per session, or ${money(pricing.unlimitedPackage)} paid in full for unlimited sessions.`,
   ],
   [
     "How to start",
