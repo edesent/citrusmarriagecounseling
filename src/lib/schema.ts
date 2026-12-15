@@ -42,7 +42,7 @@ export function siteGraph() {
         description: `Christian marriage counseling, premarital counseling and faith-based counseling for couples and families across ${practice.county}, ${practice.state}, with ${pastor.styled} of ${church.name} in Hernando.`,
         url: siteUrl,
         image: `${siteUrl}/photos/pastor-brandon-bankert-christian-counselor-hernando-fl.jpg`,
-        logo: `${siteUrl}/icon.svg`,
+        logo: `${siteUrl}/img-7951.jpeg`,
         telephone: phone.tel,
         address,
         geo: { "@type": "GeoCoordinates", latitude: place.lat, longitude: place.lng },
