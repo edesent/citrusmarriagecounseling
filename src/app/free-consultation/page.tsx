@@ -34,7 +34,7 @@ export default function FreeConsultation() {
       <section className="bg-paper">
         <div className="wrap grid gap-12 py-14 md:py-20 lg:grid-cols-[1.2fr_0.8fr]">
           <div className="rounded-[1.75rem] bg-cream p-6 ring-1 ring-ink/8 md:p-8">
-            <ConsultForm />
+            <ConsultForm topic="Not sure yet" />
           </div>
           <div>
             <h2 className="display-soft text-3xl">What happens next</h2>
