@@ -13,7 +13,7 @@ import { serviceNode } from "@/lib/schema";
 import { money, pastor, pricing } from "@/lib/site";
 
 const path = "/premarital-counseling";
-const description = `Christian premarital counseling in Citrus County, FL with Pastor Brandon Bankert in Hernando, ${money(pricing.premaritalSession)} a session. Free first consultation.`;
+const description = `Christian premarital counseling in Citrus County, FL with Pastor Brandon Bankert in Hernando. Sessions are ${money(pricing.session)} each or ${money(pricing.unlimitedPackage)} paid in full for unlimited sessions. Free first consultation.`;
 
 export const metadata: Metadata = {
   title: { absolute: "Christian Premarital Counseling in Citrus County, FL – $50/Session" },
