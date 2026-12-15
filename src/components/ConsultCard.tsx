@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { money, phone, place, pricing } from "@/lib/site";
+import { phone, place } from "@/lib/site";
 
 /** Sticky side card on the long pages: who, where, what it costs, and how to start. */
 export default function ConsultCard() {
