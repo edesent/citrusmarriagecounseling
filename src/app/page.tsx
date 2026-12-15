@@ -99,7 +99,7 @@ export default function Home() {
             </p>
             <div className="mt-6 grid w-full grid-cols-2 gap-2 sm:grid-cols-3" aria-label="Counseling specialties">
               {["Marriage", "Premarital", "Addictions", "Depression", "Anxiety", "Grief"].map((area) => (
-                <span key={area} className="rounded-full border border-accent/40 bg-white/80 px-4 py-2 text-sm font-semibold text-night">
+                <span key={area} className="flex min-h-12 items-center justify-center rounded-full border border-accent/40 bg-white/80 px-4 py-3 text-center text-base font-bold text-night sm:text-lg">
                   {area}
                 </span>
               ))}
