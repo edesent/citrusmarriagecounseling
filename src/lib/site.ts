@@ -58,9 +58,8 @@ export const pastor = {
 };
 
 /**
- * Prices. Premarital counseling is an eight-session package paid at the start;
- * the site shows the per-session price only (Eli, 2026-11-04). Leave
- * marriageSession null until there is a number to publish.
+ * Published counseling prices: $50 per session or $750 paid in full for
+ * unlimited sessions. Premarital counseling follows the same session rate.
  */
 export const pricing = {
   consultation: 0,
