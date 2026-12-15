@@ -16,7 +16,6 @@ const services = [
 export default function Footer() {
   return (
     <footer className="bg-night-deep text-white">
-      <Braid id="braid-footer" gap="var(--night-deep)" className="block opacity-90" />
       <div className="wrap grid gap-12 py-14 md:grid-cols-2 md:py-16 lg:grid-cols-[1.25fr_1fr_1fr_1fr]">
         <div>
           <div className="flex items-center gap-2.5">
