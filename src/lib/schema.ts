@@ -74,7 +74,7 @@ export function siteGraph() {
             url: `${siteUrl}/premarital-counseling`,
             priceSpecification: {
               "@type": "UnitPriceSpecification",
-              price: pricing.premaritalSession,
+              price: pricing.session,
               priceCurrency: "USD",
               referenceQuantity: { "@type": "QuantitativeValue", value: 1, unitText: "session" },
             },
