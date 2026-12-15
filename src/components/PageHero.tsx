@@ -69,7 +69,6 @@ export default function PageHero({
           </figure>
         )}
       </div>
-      <Braid id={`braid-hero-${trail[trail.length - 1]?.path.replace(/\W/g, "") || "x"}`} gap="var(--cream)" className="block" />
       <JsonLd data={breadcrumbs(trail)} />
     </section>
   );
