@@ -50,7 +50,8 @@ export default function Premarital() {
         <div className="mt-8 flex flex-wrap items-end gap-x-8 gap-y-3">
           <p>
             <span className="num block text-6xl font-extrabold tracking-tight text-accent-deep">{money(pricing.session)}</span>
-            <span className="text-muted">per session · or $750 paid in full for unlimited sessions</span>
+            <span className="text-muted">per session</span>
+            <span className="mt-2 block text-sm font-semibold text-ink/80">{money(pricing.unlimitedPackage)} paid in full for unlimited sessions</span>
           </p>
         </div>
       </PageHero>
