@@ -117,7 +117,7 @@ export default function Home() {
               </div>
             </div>
             <p className="mt-6 text-ink/70">
-              Premarital counseling <span className="num font-semibold text-ink">{money(pricing.premaritalSession)}</span> a session
+              Counseling <span className="num font-semibold text-ink">$50/session</span> or <span className="num font-semibold text-ink">$750</span> paid in full for unlimited sessions
             </p>
             <p className="mt-1 text-ink/70">
               <Link href="/faith-based-counseling" className="link text-ink/90">
