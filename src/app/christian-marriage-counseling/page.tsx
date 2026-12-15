@@ -74,6 +74,9 @@ export default function MarriageCounseling() {
               Between sessions there is usually something to practice at home: a conversation to have, a passage to read together, a habit to start or
               stop. Change happens at home, not in the office.
             </p>
+            <p>
+              Upon completion of your counseling, you will receive a certificate of completion.
+            </p>
 
             <h2>Certified marriage counseling grounded in Scripture</h2>
             <p>
