@@ -8,9 +8,7 @@ import { money, phone, place, pricing } from "./site";
  */
 
 const marriageCost =
-  pricing.marriageSession != null
-    ? `Marriage counseling is ${money(pricing.marriageSession)} a session.`
-    : "For marriage counseling, Pastor Brandon goes over the plan and the cost with you at the consultation, before you commit to anything.";
+  `Counseling is ${money(pricing.session)} per session, or you may choose the unlimited-sessions package for ${money(pricing.unlimitedPackage)}, paid in full.`;
 
 export const faq = {
   therapy: {
