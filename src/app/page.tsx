@@ -286,8 +286,9 @@ export default function Home() {
             <p className="eyebrow text-accent-deep">Premarital counseling</p>
             <h2 className="display mt-3 text-4xl md:text-5xl">Getting married in Citrus County?</h2>
             <p className="mt-5 flex items-baseline gap-3">
-              <span className="num text-5xl font-extrabold tracking-tight text-night">{money(pricing.premaritalSession)}</span>
-              <span className="text-lg text-ink/70">a session</span>
+              <span className="num text-5xl font-extrabold tracking-tight text-night">{money(pricing.session)}</span>
+              <span className="text-lg text-ink/70">per session</span>
+              <span className="block text-sm text-ink/70">Or {money(pricing.unlimitedPackage)} paid in full for unlimited sessions.</span>
             </p>
             <p className="mt-5 text-lg text-ink/80">
               Talk through the things couples fight about later while it is still easy: how you will handle money, conflict, family, children, faith and
