@@ -103,8 +103,8 @@ export default function Header() {
         aria-hidden={!open}
       >
         <div className="wrap flex h-[4.5rem] items-center justify-between">
-          <Wordmark />
-          <button type="button" onClick={() => setOpen(false)} className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 px-4 py-2 text-sm font-bold">
+          <Wordmark dark />
+          <button type="button" onClick={() => setOpen(false) className="inline-flex items-center gap-2 rounded-full border-2 border-white/60 px-4 py-2 text-sm font-bold">
             Close
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.5" strokeLinecap="round" aria-hidden>
               <path d="M6 6l12 12M18 6L6 18" />
