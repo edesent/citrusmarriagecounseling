@@ -98,7 +98,7 @@ export default function Home() {
               help for your relationship or walking through a personal hardship, you do not have to face it alone. Your first consultation is free.
             </p>
             <div className="mt-6 flex flex-wrap gap-2" aria-label="Counseling specialties">
-              {["Marriage", "Addictions", "Depression", "Anxiety", "Grief"].map((area) => (
+              {["Marriage", "Premarital", "Addictions", "Depression", "Anxiety", "Grief"].map((area) => (
                 <span key={area} className="rounded-full border border-accent/40 bg-white/80 px-4 py-2 text-sm font-semibold text-night">
                   {area}
                 </span>
