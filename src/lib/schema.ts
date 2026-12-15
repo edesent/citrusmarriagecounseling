@@ -51,7 +51,7 @@ export function siteGraph() {
         employee: { "@id": ids.pastor },
         parentOrganization: { "@id": ids.church },
         sameAs: [church.url],
-        priceRange: `Free consultation; ${money(pricing.premaritalSession)} per premarital session`,
+        priceRange: "Free consultation; $50 per session or $750 unlimited package paid in full",
         knowsAbout: [
           "Christian marriage counseling",
           "Premarital counseling",
