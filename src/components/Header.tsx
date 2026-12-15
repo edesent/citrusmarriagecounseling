@@ -84,7 +84,6 @@ export default function Header() {
             </svg>
           </button>
         </div>
-        <Braid id="braid-header" gap="var(--paper)" height={10} period={44} width={2.6} className="block" />
       </header>
 
       {/* A sibling of the header, not a child: a fixed layer inside a sticky bar gets trapped on some phones. */}
