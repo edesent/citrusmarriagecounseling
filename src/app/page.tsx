@@ -125,7 +125,7 @@ export default function Home() {
               </div>
             </div>
             <p className="mt-6 text-ink/70">
-              Counseling <span className="num font-semibold text-ink">{money(pricing.session)}</span> per session · Unlimited sessions <span className="num font-semibold text-ink">{money(pricing.unlimitedPackage)}</span> paid in full
+              Choose {money(pricing.session)} per session, or make a one-time payment of <span className="num font-semibold text-ink">{money(pricing.unlimitedPackage)}</span> for unlimited counseling sessions
             </p>
             <p className="mt-1 text-ink/70">
               <Link href="/faith-based-counseling" className="link text-ink/90">
