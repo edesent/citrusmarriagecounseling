@@ -8,15 +8,8 @@ import { nav, phone } from "@/lib/site";
 
 function Wordmark({ dark = false }: { dark?: boolean }) {
   return (
-    <span className="flex items-center gap-2.5">
-      <Mark
-        gap={dark ? "var(--night-deep)" : "var(--paper)"}
-        colors={dark ? ["var(--gold)", "var(--gold-light)", "var(--gold-deep)"] : undefined}
-        className="h-10 w-auto shrink-0 md:h-12"
-      />
-      <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
-        Renewed Biblical Counseling
-      </span>
+    <span className="flex items-center">
+      <img src="/renewed-biblical-counseling-logo.webp" alt="Renewed Biblical Counseling" className="h-14 w-14 shrink-0 object-contain md:h-16 md:w-16" />
     </span>
   );
 }
