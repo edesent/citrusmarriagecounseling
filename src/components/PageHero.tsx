@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { breadcrumbs } from "@/lib/schema";
-import Braid from "./Braid";
+
 import JsonLd from "./JsonLd";
 
 type Crumb = { name: string; path: string };
