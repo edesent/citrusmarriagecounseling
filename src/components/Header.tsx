@@ -15,7 +15,7 @@ function Wordmark({ dark = false }: { dark?: boolean }) {
         width={180}
         height={180}
         priority
-        className="h-11 w-11 shrink-0 object-contain md:h-14 md:w-14"
+        className="h-11 w-11 shrink-0 rounded-full object-cover md:h-14 md:w-14"
       />
       <span className={`display-soft whitespace-nowrap text-[0.94rem] leading-none min-[390px]:text-[1.04rem] sm:text-[1.3rem] md:text-[1.45rem] ${dark ? "text-white" : "text-night-deep"}`}>
         RENEWED Biblical Counseling
