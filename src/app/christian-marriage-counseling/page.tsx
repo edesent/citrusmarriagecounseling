@@ -89,7 +89,7 @@ export default function MarriageCounseling() {
               counseling with Pastor Brandon works on.
             </p>
             <div className="not-prose my-8 overflow-hidden rounded-[2rem] shadow-lg">
-              <img src={pics.marriageCouple.src} alt={pics.marriageCouple.alt} className="h-auto w-full" />
+              <Image src={pics.marriageCouple.src} alt={pics.marriageCouple.alt} width={pics.marriageCouple.w} height={pics.marriageCouple.h} sizes="(min-width: 768px) 50vw, 100vw" className="h-auto w-full" />
             </div>
             <ul className="not-prose grid gap-x-10 gap-y-8 md:grid-cols-2">
               {struggles.map((s) => (
