@@ -51,7 +51,7 @@ export default function Premarital() {
           <p>
             <span className="num block text-6xl font-extrabold tracking-tight text-accent-deep">$50</span>
             <span className="text-muted">per session</span>
-            <span className="mt-2 block text-sm font-semibold text-ink/75">Or unlimited sessions for $350, paid in full.</span>
+            <span className="mt-2 block text-sm font-semibold text-ink/75">Or 8 sessions for $350, paid in full.</span>
           </p>
         </div>
       </PageHero>
