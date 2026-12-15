@@ -192,38 +192,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* What people bring */}
-      <section className="bg-paper">
-        <div className="wrap py-16 md:py-24">
-          <div className="grid items-center gap-10 lg:grid-cols-[1fr_1fr]">
-            <div>
-              <p className="eyebrow text-accent-deep">What couples bring to him</p>
-              <h2 className="display mt-3 text-4xl md:text-5xl">You are not the first to say it out loud.</h2>
-              <p className="mt-4 text-lg text-ink/75">
-                Most couples wait years before they ask for help. Here is what couples say when they finally do, and what Christian marriage
-                counseling with Pastor Brandon works on.
-              </p>
-            </div>
-            <figure className="overflow-hidden rounded-[2rem] shadow-[0_40px_80px_-50px_rgba(7,8,7,0.8)]">
-              <Image src={pics.marriageCouple.src} alt={pics.marriageCouple.alt} width={pics.marriageCouple.w} height={pics.marriageCouple.h} sizes="(min-width: 1024px) 40vw, 100vw" className="h-auto w-full" />
-            </figure>
-          </div>
-          <ul className="mt-12 grid gap-x-12 gap-y-9 md:grid-cols-2">
-            {struggles.map((s) => (
-              <li key={s.said} className="border-t-2 border-accent/40 pt-5">
-                <p className="serif-italic text-2xl leading-snug text-night-deep md:text-[1.7rem]">“{s.said}”</p>
-                <p className="mt-2 text-ink/75">{s.about}</p>
-              </li>
-            ))}
-          </ul>
-          <p className="mt-12">
-            <Link href="/christian-marriage-counseling" className="btn btn-night">
-              How Christian marriage counseling works
-            </Link>
-          </p>
-        </div>
-      </section>
-
       {/* How it works */}
       <section className="bg-cream">
         <div className="wrap py-16 md:py-24">
