@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { areas } from "@/lib/areas";
 import { church, otherHelp, phone, place } from "@/lib/site";
