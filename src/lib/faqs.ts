@@ -8,7 +8,7 @@ import { money, phone, place, pricing } from "./site";
  */
 
 const marriageCost =
-  `Counseling is ${money(pricing.session)} per session, or you may choose the unlimited-sessions package for ${money(pricing.unlimitedPackage)}, paid in full.`;
+  `All counseling services are available for ${money(pricing.session)} per session. For those who prefer one simple payment, the ${money(pricing.unlimitedPackage)} package includes unlimited counseling sessions.`;
 
 export const faq = {
   therapy: {
