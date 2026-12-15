@@ -19,8 +19,12 @@ export default function ConsultCard() {
           <dd className="font-semibold">Free</dd>
         </div>
         <div className="flex justify-between gap-4">
-          <dt className="text-muted">Premarital counseling</dt>
-          <dd className="num font-semibold">{money(pricing.premaritalSession)} / session</dd>
+          <dt className="text-muted">Per session</dt>
+          <dd className="num font-semibold">$50</dd>
+        </div>
+        <div className="flex justify-between gap-4">
+          <dt className="text-muted">Unlimited sessions</dt>
+          <dd className="num font-semibold">$750 paid in full</dd>
         </div>
         <div className="flex justify-between gap-4">
           <dt className="text-muted">Where</dt>
